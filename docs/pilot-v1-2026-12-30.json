@@ -1,0 +1,129 @@
+{
+  "fetched": 402,
+  "verified": 261,
+  "relevant": 177,
+  "unique": 152,
+  "decisions": {
+    "review_title": 95,
+    "excluded_title": 34,
+    "ambiguous": 23,
+    "accepted": 152,
+    "duplicate_exact": 25,
+    "multi_location": 73
+  },
+  "duplicate": {
+    "n": 25,
+    "denominator": 402,
+    "percent": 6.22
+  },
+  "quarantine": {
+    "n": 141,
+    "denominator": 402,
+    "percent": 35.07
+  },
+  "salary": {
+    "disclosure": {
+      "n": 112,
+      "denominator": 152,
+      "percent": 73.68
+    },
+    "verified_base": {
+      "n": 10,
+      "denominator": 152,
+      "percent": 6.58
+    },
+    "annual_range": {
+      "n": 63,
+      "denominator": 152,
+      "percent": 41.45
+    },
+    "tiers": 114,
+    "multitier": 2,
+    "unknown_period": 49
+  },
+  "employers": 17,
+  "largest_employer": {
+    "n": 21,
+    "denominator": 152,
+    "percent": 13.82
+  },
+  "industries": {
+    "E-commerce": 12,
+    "Manufacturing": 27,
+    "Generative AI": 15,
+    "Data infrastructure": 2,
+    "Healthcare": 7,
+    "Financial services": 5,
+    "Technology": 42,
+    "Transportation": 42
+  },
+  "largest_industry": {
+    "n": 42,
+    "denominator": 152,
+    "percent": 27.63
+  },
+  "states": {
+    "CA": 89,
+    "Unknown": 24,
+    "CO": 3,
+    "AL": 1,
+    "MA": 9,
+    "DC": 3,
+    "NY": 13,
+    "WA": 4,
+    "TX": 1,
+    "MD": 4,
+    "KY": 1
+  },
+  "roles": {
+    "Data Scientist": 42,
+    "Machine Learning Engineer": 57,
+    "Data Engineer": 20,
+    "AI Engineer": 3,
+    "Research Scientist": 25,
+    "Applied Scientist": 3,
+    "Data Analyst": 2
+  },
+  "dates": [
+    "2022-05-04",
+    "2026-12-29"
+  ],
+  "source_missing": {
+    "stapply:greenhouse": {
+      "pay": {
+        "n": 32,
+        "denominator": 131,
+        "percent": 24.43
+      },
+      "state": {
+        "n": 24,
+        "denominator": 131,
+        "percent": 18.32
+      },
+      "experience": {
+        "n": 131,
+        "denominator": 131,
+        "percent": 100.0
+      }
+    },
+    "stapply:lever": {
+      "pay": {
+        "n": 8,
+        "denominator": 21,
+        "percent": 38.1
+      },
+      "state": {
+        "n": 0,
+        "denominator": 21,
+        "percent": 0.0
+      },
+      "experience": {
+        "n": 21,
+        "denominator": 21,
+        "percent": 100.0
+      }
+    }
+  },
+  "dataset": "pilot-v1-2026-12-30",
+  "hash": "60cb6f55ac8a99b934b917dcefb1ed37096166265d5dd3d3b49b7207ff624a9b"
+}

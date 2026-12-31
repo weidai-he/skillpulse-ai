@@ -1,0 +1,92 @@
+name: Verify SkillPulse
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 6 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.15"
+      - run: uv python install 3.12
+      - run: uv sync --locked
+      - run: uv run --locked ruff check .
+      - run: uv run --locked ruff format --check .
+      - run: uv run --locked mypy src
+      - run: uv run --locked pytest -ra
+      - run: uv sync --locked --group analysis --group ai --group ml
+      - run: uv run --no-sync pytest -ra
+
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: frontend
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.15"
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run unit
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: cp -R .next/static .next/standalone/.next/ && npm test
+        env:
+          PW_STANDALONE: "1"
+
+  containers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build both images and exercise PostgreSQL with pgvector
+        run: |
+          export POSTGRES_PASSWORD="$(openssl rand -hex 24)"
+          trap 'docker compose down -v' EXIT
+          docker compose config --quiet
+          docker compose up --build --wait --wait-timeout 240
+          curl -fsS http://localhost:8000/api/v1/ready | jq -e '.status == "ready"'
+          docker compose exec -T db psql -U skillpulse -d skillpulse -Atc "SELECT extname FROM pg_extension WHERE extname='vector'" | grep -x vector
+          docker compose exec -T backend uv run --no-sync alembic upgrade head
+          docker compose exec -T backend uv run --no-sync python -m skillpulse.db.seed | jq -e '.created == false'
+          curl -fsS --retry 10 --retry-connrefused http://127.0.0.1:3000/api/v1/analytics/workspace?mode=demo | jq -e '.postings == 3626'
+          curl -fsS http://127.0.0.1:8000/api/v1/market/summary | jq -e '.is_synthetic and .postings == 3626'
+
+  security:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm audit --audit-level=high
+        working-directory: frontend
+      - uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        if: always()
+        with:
+          scan-type: fs
+          scan-ref: .
+          scanners: vuln,secret,misconfig
+          severity: HIGH,CRITICAL
+          exit-code: '1'
+

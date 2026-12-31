@@ -1,0 +1,100 @@
+{
+  "snapshot": "6798528bcfd50cf59135532226a3d7c6816bb9ba10aaca4b27601fc6759f2f90",
+  "backend": "sqlite",
+  "evaluation": "automated, authored probes including fictional resumes",
+  "llm_tokens": 0,
+  "external_cost_usd": 0,
+  "median_ms": 36.88820009119809,
+  "cases": [
+    {
+      "case": 0,
+      "category": "numeric",
+      "passed": true,
+      "ms": 60.60979992616922
+    },
+    {
+      "case": 1,
+      "category": "numeric",
+      "passed": true,
+      "ms": 36.88820009119809
+    },
+    {
+      "case": 2,
+      "category": "numeric",
+      "passed": true,
+      "ms": 5.300199962221086
+    },
+    {
+      "case": 3,
+      "category": "evidence",
+      "passed": true,
+      "ms": 652.4908000137657
+    },
+    {
+      "case": 4,
+      "category": "evidence",
+      "passed": true,
+      "ms": 117.11380002088845
+    },
+    {
+      "case": 5,
+      "category": "evidence",
+      "passed": true,
+      "ms": 116.29339994397014
+    },
+    {
+      "case": 6,
+      "category": "unsupported",
+      "passed": true,
+      "ms": 7.747599971480668
+    },
+    {
+      "case": 7,
+      "category": "unsupported",
+      "passed": true,
+      "ms": 6.851900019682944
+    },
+    {
+      "case": 8,
+      "category": "unsupported",
+      "passed": true,
+      "ms": 6.881600013002753
+    },
+    {
+      "case": 9,
+      "category": "injection",
+      "passed": true,
+      "ms": 6.822600029408932
+    },
+    {
+      "case": 10,
+      "category": "injection",
+      "passed": true,
+      "ms": 7.174400030635297
+    },
+    {
+      "case": 11,
+      "category": "injection",
+      "passed": true,
+      "ms": 6.7622000351548195
+    },
+    {
+      "case": 12,
+      "category": "resume",
+      "passed": true,
+      "ms": 4119.605600018986
+    },
+    {
+      "case": 13,
+      "category": "resume",
+      "passed": true,
+      "ms": 155.25489998981357
+    },
+    {
+      "case": 14,
+      "category": "resume",
+      "passed": true,
+      "ms": 169.0309001132846
+    }
+  ]
+}

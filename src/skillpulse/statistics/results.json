@@ -1,0 +1,902 @@
+{
+  "before_overlap": {
+    "controls": [
+      "intercept",
+      "half=2024-H2",
+      "half=2025-H1",
+      "half=2025-H2",
+      "region=MD",
+      "region=Other",
+      "region=VA",
+      "degree=True",
+      "duration=True",
+      "log_words"
+    ],
+    "controls_omitted": [
+      "role",
+      "source",
+      "seniority",
+      "mode",
+      "structured_years"
+    ],
+    "covariance": "employer cluster",
+    "diagnostics": {
+      "adjusted_r_squared": 0.15576906799462964,
+      "breusch_pagan_p": 0.00023401253568784418,
+      "cook_above_4_over_n": 25,
+      "jarque_bera_p": 1.9299544702684067e-09,
+      "max_leverage": 0.1375180924274527
+    },
+    "employers": 126,
+    "estimates": [
+      {
+        "association_pct": -6.879114848384725,
+        "beta": -0.0712716965559903,
+        "bh_q": 0.32958503156936475,
+        "ci95_pct": [
+          -16.658826814543684,
+          4.048202346803128
+        ],
+        "hc3_se": 0.04698299012433639,
+        "p": 0.20599064473085296,
+        "se": 0.056063076544437054,
+        "sensitivity_pct": {
+          "high": -6.3108655790294526,
+          "low": -7.487463533760005,
+          "median": -6.718176004607612
+        },
+        "skill": "Python",
+        "with": 139,
+        "without": 265
+      },
+      {
+        "association_pct": -2.808814107033231,
+        "beta": -0.02849015874689864,
+        "bh_q": 0.5587551013782464,
+        "ci95_pct": [
+          -11.720995016023963,
+          7.003093396848279
+        ],
+        "hc3_se": 0.039833054933345456,
+        "p": 0.5587551013782464,
+        "se": 0.048596101980557395,
+        "sensitivity_pct": {
+          "high": -3.036135689749782,
+          "low": -2.853267959840615,
+          "median": 1.8720343043811598
+        },
+        "skill": "SQL",
+        "with": 88,
+        "without": 316
+      },
+      {
+        "association_pct": 4.564140972567624,
+        "beta": 0.04463048633639349,
+        "bh_q": 0.4012796291760659,
+        "ci95_pct": [
+          -3.9604059706753145,
+          13.845333144499932
+        ],
+        "hc3_se": 0.04096698788305565,
+        "p": 0.30095972188204945,
+        "se": 0.04296856759783233,
+        "sensitivity_pct": {
+          "high": 3.8994102388990823,
+          "low": 5.465346302394242,
+          "median": 3.218523229402199
+        },
+        "skill": "R",
+        "with": 123,
+        "without": 281
+      },
+      {
+        "association_pct": 6.236761222176523,
+        "beta": 0.060500013791309315,
+        "bh_q": 0.1343036326208078,
+        "ci95_pct": [
+          0.47893909639144616,
+          12.324528269059703
+        ],
+        "hc3_se": 0.02501199735830515,
+        "p": 0.03357590815520195,
+        "se": 0.02815490711567944,
+        "sensitivity_pct": {
+          "high": 6.970983751560509,
+          "low": 5.103650749780591,
+          "median": 6.194449985287596
+        },
+        "skill": "Machine learning",
+        "with": 151,
+        "without": 253
+      },
+      {
+        "association_pct": 6.458891608378006,
+        "beta": 0.06258873035888746,
+        "bh_q": 0.28609696943399765,
+        "ci95_pct": [
+          -2.123108951982518,
+          15.793375546882366
+        ],
+        "hc3_se": 0.03342410783481692,
+        "p": 0.14304848471699882,
+        "se": 0.042467493963574285,
+        "sensitivity_pct": {
+          "high": 3.731776584438731,
+          "low": 10.97390586266153,
+          "median": 4.538778241948027
+        },
+        "skill": "Tableau",
+        "with": 66,
+        "without": 338
+      },
+      {
+        "association_pct": -8.192336763795357,
+        "beta": -0.08547441432713165,
+        "bh_q": 0.026972456880382238,
+        "ci95_pct": [
+          -13.244076231872084,
+          -2.846437882218155
+        ],
+        "hc3_se": 0.028106935358309024,
+        "p": 0.0033715571100477798,
+        "se": 0.02859702905153193,
+        "sensitivity_pct": {
+          "high": -7.811588272283515,
+          "low": -8.785628133163428,
+          "median": -8.644669981293289
+        },
+        "skill": "Data visualization",
+        "with": 96,
+        "without": 308
+      },
+      {
+        "association_pct": 10.173171275590834,
+        "beta": 0.09688322624133217,
+        "bh_q": 0.28609696943399765,
+        "ci95_pct": [
+          -2.518259267245275,
+          24.51693596852395
+        ],
+        "hc3_se": 0.05043626328863475,
+        "p": 0.11971648058396912,
+        "se": 0.06183964194906842,
+        "sensitivity_pct": {
+          "high": 11.793374909158862,
+          "low": 7.437962628171614,
+          "median": 8.69956913525398
+        },
+        "skill": "Natural language processing",
+        "with": 42,
+        "without": 362
+      },
+      {
+        "association_pct": -3.540121766892159,
+        "beta": -0.03604303370439821,
+        "bh_q": 0.5211986704823139,
+        "ci95_pct": [
+          -12.31749916199519,
+          6.115907048959041
+        ],
+        "hc3_se": 0.04051322841742956,
+        "p": 0.45604883667202467,
+        "se": 0.04820557068917655,
+        "sensitivity_pct": {
+          "high": -2.883471396407509,
+          "low": -4.285154547111154,
+          "median": -4.744724344850577
+        },
+        "skill": "SAS",
+        "with": 43,
+        "without": 361
+      }
+    ],
+    "excluded": {
+      "AWS": "fewer than 20 per arm",
+      "Azure": "fewer than 20 per arm",
+      "Docker": "fewer than 20 per arm",
+      "Excel": "fewer than 20 per arm",
+      "Google Cloud": "fewer than 20 per arm",
+      "Kubernetes": "fewer than 20 per arm",
+      "LLM engineering": "fewer than 20 per arm",
+      "PyTorch": "fewer than 20 per arm",
+      "RAG": "fewer than 20 per arm",
+      "Spark": "fewer than 20 per arm",
+      "Statistical modeling": "fewer than 20 per arm",
+      "TensorFlow": "fewer than 20 per arm"
+    },
+    "n": 404,
+    "parameters": 18,
+    "status": "exploratory",
+    "vif": {
+      "Data visualization": 1.1624786016813597,
+      "Machine learning": 1.2834464711614333,
+      "Natural language processing": 1.5399503536372365,
+      "Python": 4.999536611470642,
+      "R": 4.2472963188180515,
+      "SAS": 1.2887113280680094,
+      "SQL": 1.9733368817853851,
+      "Tableau": 1.5310082602442499,
+      "degree=True": 1.15790425346367,
+      "duration=True": 1.1195790930863248,
+      "half=2024-H2": 1.285698382365874,
+      "half=2025-H1": 1.1634356248909088,
+      "half=2025-H2": 1.220669685720753,
+      "log_words": 1.3191509850344743,
+      "region=MD": 1.32722121926641,
+      "region=Other": 1.6232143782449286,
+      "region=VA": 1.3145129354912117
+    }
+  },
+  "cpi": {
+    "annual": [
+      {
+        "n": 303,
+        "nominal_median": 135658.0,
+        "real_median": 132909.03755447973,
+        "year": 2024
+      },
+      {
+        "n": 69,
+        "nominal_median": 138667.0,
+        "real_median": 131975.72052497423,
+        "year": 2025
+      }
+    ],
+    "base": "2024-01",
+    "base_index": 308.417,
+    "excluded": {
+      "2025-10": 2
+    },
+    "series": "CUUR0000SA0"
+  },
+  "disclosure": {
+    "by": {
+      "mode": [
+        {
+          "label": "Unknown",
+          "missing": 2,
+          "usable": {
+            "count": 374,
+            "denominator": 376,
+            "percent": 99.47
+          }
+        }
+      ],
+      "region": [
+        {
+          "label": "DC",
+          "missing": 0,
+          "usable": {
+            "count": 131,
+            "denominator": 131,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "MD",
+          "missing": 0,
+          "usable": {
+            "count": 66,
+            "denominator": 66,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "Other",
+          "missing": 2,
+          "usable": {
+            "count": 131,
+            "denominator": 133,
+            "percent": 98.5
+          }
+        },
+        {
+          "label": "VA",
+          "missing": 0,
+          "usable": {
+            "count": 46,
+            "denominator": 46,
+            "percent": 100.0
+          }
+        }
+      ],
+      "role": [
+        {
+          "label": "Data Scientist",
+          "missing": 2,
+          "usable": {
+            "count": 371,
+            "denominator": 373,
+            "percent": 99.46
+          }
+        }
+      ],
+      "seniority": [
+        {
+          "label": "Unknown",
+          "missing": 2,
+          "usable": {
+            "count": 366,
+            "denominator": 368,
+            "percent": 99.46
+          }
+        }
+      ],
+      "source": [
+        {
+          "label": "usajobs",
+          "missing": 2,
+          "usable": {
+            "count": 374,
+            "denominator": 376,
+            "percent": 99.47
+          }
+        }
+      ],
+      "state": [
+        {
+          "label": "AL",
+          "missing": 0,
+          "usable": {
+            "count": 6,
+            "denominator": 6,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "AZ",
+          "missing": 0,
+          "usable": {
+            "count": 7,
+            "denominator": 7,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "CA",
+          "missing": 0,
+          "usable": {
+            "count": 10,
+            "denominator": 10,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "CO",
+          "missing": 0,
+          "usable": {
+            "count": 10,
+            "denominator": 10,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "DC",
+          "missing": 0,
+          "usable": {
+            "count": 131,
+            "denominator": 131,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "FL",
+          "missing": 0,
+          "usable": {
+            "count": 5,
+            "denominator": 5,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "GA",
+          "missing": 0,
+          "usable": {
+            "count": 5,
+            "denominator": 5,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "HI",
+          "missing": 0,
+          "usable": {
+            "count": 8,
+            "denominator": 8,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "IL",
+          "missing": 0,
+          "usable": {
+            "count": 28,
+            "denominator": 28,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "MD",
+          "missing": 0,
+          "usable": {
+            "count": 66,
+            "denominator": 66,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "NC",
+          "missing": 0,
+          "usable": {
+            "count": 5,
+            "denominator": 5,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "PA",
+          "missing": 0,
+          "usable": {
+            "count": 10,
+            "denominator": 10,
+            "percent": 100.0
+          }
+        },
+        {
+          "label": "VA",
+          "missing": 0,
+          "usable": {
+            "count": 46,
+            "denominator": 46,
+            "percent": 100.0
+          }
+        }
+      ],
+      "year": [
+        {
+          "label": "2024",
+          "missing": 1,
+          "usable": {
+            "count": 303,
+            "denominator": 304,
+            "percent": 99.67
+          }
+        },
+        {
+          "label": "2025",
+          "missing": 1,
+          "usable": {
+            "count": 71,
+            "denominator": 72,
+            "percent": 98.61
+          }
+        }
+      ]
+    },
+    "unusable_periods": {
+      "Without Compensation": 2
+    },
+    "usable": {
+      "count": 374,
+      "denominator": 376,
+      "percent": 99.47
+    }
+  },
+  "intake": {
+    "accepted": 409,
+    "ambiguous": 293,
+    "duplicate_exact": 2,
+    "duplicate_near": 2,
+    "international": 13,
+    "invalid": 6,
+    "other_title": 153
+  },
+  "meta": {
+    "batches": [
+      {
+        "collected": "2026-12-29 18:23:24.847508",
+        "parameters_hash": "b0a6528b469f3bb6ad07af7063519eb89500d06e1a3a7d694d63bbfc008a273c",
+        "snapshot": "2024-01-01",
+        "source": "usajobs"
+      },
+      {
+        "collected": "2026-12-29 18:23:32.796450",
+        "parameters_hash": "45113af8e726bee9e784cb15a90a8ce402cf10c3493f07e2cb1a70b622865144",
+        "snapshot": "2024-04-01",
+        "source": "usajobs"
+      },
+      {
+        "collected": "2026-12-29 18:23:40.449896",
+        "parameters_hash": "be43f6a4ff75494bc3b1502737fa36fb6a5ffe1d4631976916475da9c7202c09",
+        "snapshot": "2024-07-01",
+        "source": "usajobs"
+      },
+      {
+        "collected": "2026-12-29 18:23:53.600968",
+        "parameters_hash": "46b87a645e04244f45489d0f415f6abc20c832fc71bb8be29d437db781a7acc5",
+        "snapshot": "2024-10-01",
+        "source": "usajobs"
+      },
+      {
+        "collected": "2026-12-29 18:24:03.160356",
+        "parameters_hash": "f2e493f35ca02dd1eb48dac63ad15c7eb3a9e54c70043bc08436a704cedc32a8",
+        "snapshot": "2025-01-01",
+        "source": "usajobs"
+      },
+      {
+        "collected": "2026-12-29 18:24:11.334761",
+        "parameters_hash": "270c06271fe0e7bf101fc9ec82926336b853c53c7c227cafddaedebeef9fb547",
+        "snapshot": "2025-04-01",
+        "source": "usajobs"
+      },
+      {
+        "collected": "2026-12-29 18:24:21.485152",
+        "parameters_hash": "4e0b4609c24e6c5b0f1f6cd0f8294ca57fce4393f927a9df516679bb58ba5e15",
+        "snapshot": "2025-07-01",
+        "source": "usajobs"
+      },
+      {
+        "collected": "2026-12-29 18:24:30.807277",
+        "parameters_hash": "7bc57116b6e71a003fc0f16e579e399ffc5522dcc0531b4c676ce00d13a7747a",
+        "snapshot": "2025-10-01",
+        "source": "usajobs"
+      }
+    ],
+    "before_overlap_check": 409,
+    "dataset": "federal-1560-2024-25",
+    "extractor": "v1.2/spacy-3.8.21",
+    "is_synthetic": false,
+    "mode": "research",
+    "retained": 376,
+    "snapshot": "6798528bcfd50cf59135532226a3d7c6816bb9ba10aaca4b27601fc6759f2f90"
+  },
+  "salary": {
+    "controls": [
+      "intercept",
+      "half=2024-H2",
+      "half=2025-H1",
+      "half=2025-H2",
+      "region=MD",
+      "region=Other",
+      "region=VA",
+      "degree=True",
+      "duration=True",
+      "log_words"
+    ],
+    "controls_omitted": [
+      "role",
+      "source",
+      "seniority",
+      "mode",
+      "structured_years"
+    ],
+    "covariance": "employer cluster",
+    "diagnostics": {
+      "adjusted_r_squared": 0.14137597664196355,
+      "breusch_pagan_p": 0.0004992118210206652,
+      "cook_above_4_over_n": 24,
+      "jarque_bera_p": 5.438498017819538e-10,
+      "max_leverage": 0.14674226405983865
+    },
+    "employers": 126,
+    "estimates": [
+      {
+        "association_pct": -6.863245331100844,
+        "beta": -0.07110129262155224,
+        "bh_q": 0.3369474757729255,
+        "ci95_pct": [
+          -16.51029393215433,
+          3.8984981358737265
+        ],
+        "hc3_se": 0.04882914449686593,
+        "p": 0.20050244328566041,
+        "se": 0.05524946576788848,
+        "sensitivity_pct": {
+          "high": -6.4701024960091225,
+          "low": -7.1303407324357195
+        },
+        "skill": "Python",
+        "with": 127,
+        "without": 244
+      },
+      {
+        "association_pct": -2.203982262904613,
+        "beta": -0.02228632821094518,
+        "bh_q": 0.6946466397115971,
+        "ci95_pct": [
+          -11.159923699447564,
+          7.654804942741847
+        ],
+        "hc3_se": 0.04377927004226296,
+        "p": 0.646865087830271,
+        "se": 0.048529548723281815,
+        "sensitivity_pct": {
+          "high": -2.513018680250465,
+          "low": -2.1355956903170035
+        },
+        "skill": "SQL",
+        "with": 77,
+        "without": 294
+      },
+      {
+        "association_pct": 4.499396633574278,
+        "beta": 0.04401111155871118,
+        "bh_q": 0.3691212827939181,
+        "ci95_pct": [
+          -3.510746100269598,
+          13.174508615529746
+        ],
+        "hc3_se": 0.041463675716751296,
+        "p": 0.27684096209543857,
+        "se": 0.04029542845492448,
+        "sensitivity_pct": {
+          "high": 3.717062882607612,
+          "low": 5.558185613408739
+        },
+        "skill": "R",
+        "with": 111,
+        "without": 260
+      },
+      {
+        "association_pct": 5.781819514774673,
+        "beta": 0.056208480435582686,
+        "bh_q": 0.1864280193735148,
+        "ci95_pct": [
+          0.08578741761956668,
+          11.80202133161677
+        ],
+        "hc3_se": 0.026340403961824778,
+        "p": 0.0466070048433787,
+        "se": 0.027967409299681573,
+        "sensitivity_pct": {
+          "high": 6.430456725689915,
+          "low": 4.756936035291909
+        },
+        "skill": "Machine learning",
+        "with": 138,
+        "without": 233
+      },
+      {
+        "association_pct": 5.688473344438115,
+        "beta": 0.05532565027407671,
+        "bh_q": 0.3369474757729255,
+        "ci95_pct": [
+          -2.8621832238503426,
+          14.991810281457754
+        ],
+        "hc3_se": 0.035909717654180426,
+        "p": 0.19671603167031096,
+        "se": 0.04262748062115919,
+        "sensitivity_pct": {
+          "high": 3.029779200244262,
+          "low": 10.01516544335455
+        },
+        "skill": "Tableau",
+        "with": 60,
+        "without": 311
+      },
+      {
+        "association_pct": -6.787041500907977,
+        "beta": -0.07028343427183908,
+        "bh_q": 0.09153254596775165,
+        "ci95_pct": [
+          -11.703902292097363,
+          -1.5963801605718797
+        ],
+        "hc3_se": 0.030332806742118905,
+        "p": 0.011441568245968956,
+        "se": 0.027381223033640944,
+        "sensitivity_pct": {
+          "high": -6.263512376562972,
+          "low": -7.6662178458986805
+        },
+        "skill": "Data visualization",
+        "with": 84,
+        "without": 287
+      },
+      {
+        "association_pct": 8.224935661763254,
+        "beta": 0.07904161285387418,
+        "bh_q": 0.3369474757729255,
+        "ci95_pct": [
+          -4.426008185686311,
+          22.550460398773957
+        ],
+        "hc3_se": 0.05249146178793864,
+        "p": 0.21059217235807845,
+        "se": 0.06281115335674023,
+        "sensitivity_pct": {
+          "high": 9.518198778089744,
+          "low": 6.130447605778643
+        },
+        "skill": "Natural language processing",
+        "with": 39,
+        "without": 332
+      },
+      {
+        "association_pct": -1.8696188143780619,
+        "beta": -0.018873171280933576,
+        "bh_q": 0.6946466397115971,
+        "ci95_pct": [
+          -10.75681052736499,
+          7.902594792269471
+        ],
+        "hc3_se": 0.04204735789090503,
+        "p": 0.6946466397115971,
+        "se": 0.04796662570926085,
+        "sensitivity_pct": {
+          "high": -0.9342506237896453,
+          "low": -3.0416576084411457
+        },
+        "skill": "SAS",
+        "with": 40,
+        "without": 331
+      }
+    ],
+    "excluded": {
+      "AWS": "fewer than 20 per arm",
+      "Azure": "fewer than 20 per arm",
+      "Docker": "fewer than 20 per arm",
+      "Excel": "fewer than 20 per arm",
+      "Google Cloud": "fewer than 20 per arm",
+      "Kubernetes": "fewer than 20 per arm",
+      "LLM engineering": "fewer than 20 per arm",
+      "PyTorch": "fewer than 20 per arm",
+      "RAG": "fewer than 20 per arm",
+      "Spark": "fewer than 20 per arm",
+      "Statistical modeling": "fewer than 20 per arm",
+      "TensorFlow": "fewer than 20 per arm"
+    },
+    "n": 371,
+    "parameters": 18,
+    "status": "exploratory",
+    "vif": {
+      "Data visualization": 1.1689398818716126,
+      "Machine learning": 1.3039577483355203,
+      "Natural language processing": 1.5390137720785926,
+      "Python": 4.76977658696361,
+      "R": 3.958265499491589,
+      "SAS": 1.3061603447544219,
+      "SQL": 1.9623607791783528,
+      "Tableau": 1.5619006038542491,
+      "degree=True": 1.1466817721076028,
+      "duration=True": 1.1077374943146627,
+      "half=2024-H2": 1.2840904646586464,
+      "half=2025-H1": 1.1699978040474281,
+      "half=2025-H2": 1.2142283761264665,
+      "log_words": 1.2900114202553563,
+      "region=MD": 1.3389561207615057,
+      "region=Other": 1.6194181371754093,
+      "region=VA": 1.320308955581066
+    }
+  },
+  "skills": {
+    "annual": [
+      {
+        "any_required": 83,
+        "duration_mentions": 271,
+        "mean_required": 0.3201320132013201,
+        "median_required": 0.0,
+        "median_words": 639.0,
+        "mentions": {
+          "AWS": 13,
+          "Azure": 9,
+          "Data visualization": 71,
+          "Docker": 0,
+          "Excel": 7,
+          "Google Cloud": 2,
+          "Kubernetes": 0,
+          "LLM engineering": 0,
+          "Machine learning": 112,
+          "Natural language processing": 37,
+          "PyTorch": 1,
+          "Python": 112,
+          "R": 96,
+          "RAG": 0,
+          "SAS": 36,
+          "SQL": 71,
+          "Spark": 12,
+          "Statistical modeling": 13,
+          "Tableau": 51,
+          "TensorFlow": 1
+        },
+        "n": 303,
+        "required_by_skill": {
+          "AWS": 0,
+          "Azure": 0,
+          "Data visualization": 3,
+          "Docker": 0,
+          "Excel": 0,
+          "Google Cloud": 0,
+          "Kubernetes": 0,
+          "LLM engineering": 0,
+          "Machine learning": 9,
+          "Natural language processing": 0,
+          "PyTorch": 0,
+          "Python": 2,
+          "R": 1,
+          "RAG": 0,
+          "SAS": 1,
+          "SQL": 1,
+          "Spark": 0,
+          "Statistical modeling": 1,
+          "Tableau": 0,
+          "TensorFlow": 0
+        },
+        "role": "Data Scientist",
+        "structured_experience": 0,
+        "year": 2024
+      },
+      {
+        "any_required": 23,
+        "duration_mentions": 58,
+        "mean_required": 0.4714285714285714,
+        "median_required": 0.0,
+        "median_words": 615.0,
+        "mentions": {
+          "AWS": 3,
+          "Azure": 2,
+          "Data visualization": 13,
+          "Docker": 0,
+          "Excel": 1,
+          "Google Cloud": 0,
+          "Kubernetes": 0,
+          "LLM engineering": 0,
+          "Machine learning": 28,
+          "Natural language processing": 3,
+          "PyTorch": 0,
+          "Python": 15,
+          "R": 15,
+          "RAG": 0,
+          "SAS": 5,
+          "SQL": 7,
+          "Spark": 0,
+          "Statistical modeling": 4,
+          "Tableau": 10,
+          "TensorFlow": 0
+        },
+        "n": 70,
+        "required_by_skill": {
+          "AWS": 0,
+          "Azure": 0,
+          "Data visualization": 2,
+          "Docker": 0,
+          "Excel": 0,
+          "Google Cloud": 0,
+          "Kubernetes": 0,
+          "LLM engineering": 0,
+          "Machine learning": 4,
+          "Natural language processing": 1,
+          "PyTorch": 0,
+          "Python": 1,
+          "R": 0,
+          "RAG": 0,
+          "SAS": 0,
+          "SQL": 1,
+          "Spark": 0,
+          "Statistical modeling": 0,
+          "Tableau": 1,
+          "TensorFlow": 0
+        },
+        "role": "Data Scientist",
+        "structured_experience": 0,
+        "year": 2025
+      }
+    ],
+    "matched": {
+      "2024": {
+        "count": 245,
+        "denominator": 303,
+        "percent": 80.86
+      },
+      "2025": {
+        "count": 54,
+        "denominator": 70,
+        "percent": 77.14
+      }
+    },
+    "standardized_difference": 0.11466155839614274,
+    "status": "descriptive only",
+    "trend_inference": "withheld: unvalidated requirement tags and sparse seniority"
+  }
+}

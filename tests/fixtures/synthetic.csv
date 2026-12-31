@@ -1,0 +1,5 @@
+external_id,title,company,posted_on,country,state,city,mode,remote_us,salary_min,salary_max,currency,period,basis,salary_source,experience_years,is_synthetic
+demo-1,Data Analyst,Demo A,2024-01-01,US,California,San Francisco,hybrid,,40,60,USD,hour,base,employer,3,true
+demo-2,ML Engineer,Demo B,2024-02-01,US,,,remote,true,,,,,,,,true
+demo-3,AI Engineer,Demo C,2024-03-01,US,,,remote,,,,,,,,,true
+demo-4,Data Engineer,Demo D,2024-04-01,CA,Ontario,Toronto,on-site,,,,,,,,,true

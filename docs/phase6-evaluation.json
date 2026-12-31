@@ -1,0 +1,622 @@
+{
+  "test": {
+    "global": {
+      "n": 27,
+      "mae": 25261.277777777777,
+      "rmse": 31146.301868493687,
+      "median_ae": 21819.5,
+      "r2": -0.035546315507058335,
+      "groups": {
+        "occupation": {
+          "Data Engineer": {
+            "n": 2,
+            "suppressed": true
+          },
+          "Data Scientist": {
+            "n": 25,
+            "mae": 21766.42,
+            "rmse": 25834.17087831541,
+            "median_ae": 21819.5,
+            "r2": -0.0007697133080075691
+          }
+        },
+        "seniority": {
+          "Unknown": {
+            "n": 24,
+            "mae": 25516.541666666668,
+            "rmse": 31829.04910088686,
+            "median_ae": 24632.0,
+            "r2": -0.04158975519539143
+          },
+          "lead": {
+            "n": 1,
+            "suppressed": true
+          },
+          "mid level": {
+            "n": 2,
+            "suppressed": true
+          }
+        },
+        "region": {
+          "Northeast": {
+            "n": 2,
+            "suppressed": true
+          },
+          "South": {
+            "n": 21,
+            "mae": 23015.333333333332,
+            "rmse": 26938.110750561624,
+            "median_ae": 21819.5,
+            "r2": -0.01976182352397493
+          },
+          "West": {
+            "n": 4,
+            "suppressed": true
+          }
+        }
+      },
+      "mae_savings": {
+        "global": 0.0,
+        "local": 141.45370370370438
+      }
+    },
+    "local": {
+      "n": 27,
+      "mae": 25402.73148148148,
+      "rmse": 31156.501271545178,
+      "median_ae": 27444.5,
+      "r2": -0.036224642176051924,
+      "groups": {
+        "occupation": {
+          "Data Engineer": {
+            "n": 2,
+            "suppressed": true
+          },
+          "Data Scientist": {
+            "n": 25,
+            "mae": 21919.19,
+            "rmse": 25847.45001895738,
+            "median_ae": 20085.5,
+            "r2": -0.001798798181584571
+          }
+        },
+        "seniority": {
+          "Unknown": {
+            "n": 24,
+            "mae": 25675.677083333332,
+            "rmse": 31840.277157904697,
+            "median_ae": 27598.25,
+            "r2": -0.04232474994187907
+          },
+          "lead": {
+            "n": 1,
+            "suppressed": true
+          },
+          "mid level": {
+            "n": 2,
+            "suppressed": true
+          }
+        },
+        "region": {
+          "Northeast": {
+            "n": 2,
+            "suppressed": true
+          },
+          "South": {
+            "n": 21,
+            "mae": 21755.904761904763,
+            "rmse": 26031.110213138654,
+            "median_ae": 20085.5,
+            "r2": 0.04775245192732924
+          },
+          "West": {
+            "n": 4,
+            "suppressed": true
+          }
+        }
+      },
+      "mae_savings": {
+        "global": -141.45370370370438,
+        "local": 0.0
+      }
+    },
+    "linear": {
+      "n": 27,
+      "mae": 27642.556779878563,
+      "rmse": 35411.94528742938,
+      "median_ae": 21457.752031591488,
+      "r2": -0.3386163338765553,
+      "groups": {
+        "occupation": {
+          "Data Engineer": {
+            "n": 2,
+            "suppressed": true
+          },
+          "Data Scientist": {
+            "n": 25,
+            "mae": 23406.88776189453,
+            "rmse": 28892.33237213835,
+            "median_ae": 18578.72122951984,
+            "r2": -0.2517289665522846
+          }
+        },
+        "seniority": {
+          "Unknown": {
+            "n": 24,
+            "mae": 27516.55973533828,
+            "rmse": 35790.13479915181,
+            "median_ae": 20018.236630555664,
+            "r2": -0.31697047748297535
+          },
+          "lead": {
+            "n": 1,
+            "suppressed": true
+          },
+          "mid level": {
+            "n": 2,
+            "suppressed": true
+          }
+        },
+        "region": {
+          "Northeast": {
+            "n": 2,
+            "suppressed": true
+          },
+          "South": {
+            "n": 21,
+            "mae": 25345.949510228416,
+            "rmse": 30732.995905871845,
+            "median_ae": 21457.752031591488,
+            "r2": -0.3273158405336871
+          },
+          "West": {
+            "n": 4,
+            "suppressed": true
+          }
+        }
+      },
+      "mae_savings": {
+        "global": -2381.279002100786,
+        "local": -2239.8252983970815
+      }
+    },
+    "ridge": {
+      "n": 27,
+      "mae": 24482.837904693075,
+      "rmse": 30404.268178157177,
+      "median_ae": 18542.20139016601,
+      "r2": 0.01320790915353287,
+      "groups": {
+        "occupation": {
+          "Data Engineer": {
+            "n": 2,
+            "suppressed": true
+          },
+          "Data Scientist": {
+            "n": 25,
+            "mae": 21172.467821286536,
+            "rmse": 25521.441039815116,
+            "median_ae": 17501.895623464457,
+            "r2": 0.023312828718407452
+          }
+        },
+        "seniority": {
+          "Unknown": {
+            "n": 24,
+            "mae": 25139.49574775669,
+            "rmse": 31380.427970697165,
+            "median_ae": 20808.10356764507,
+            "r2": -0.012434872803753771
+          },
+          "lead": {
+            "n": 1,
+            "suppressed": true
+          },
+          "mid level": {
+            "n": 2,
+            "suppressed": true
+          }
+        },
+        "region": {
+          "Northeast": {
+            "n": 2,
+            "suppressed": true
+          },
+          "South": {
+            "n": 21,
+            "mae": 23087.0722592013,
+            "rmse": 27306.488978772395,
+            "median_ae": 23074.00574512413,
+            "r2": -0.047842977109638474
+          },
+          "West": {
+            "n": 4,
+            "suppressed": true
+          }
+        }
+      },
+      "mae_savings": {
+        "global": 778.4398730847024,
+        "local": 919.8935767884068
+      }
+    },
+    "elastic": {
+      "n": 27,
+      "mae": 25243.560402978324,
+      "rmse": 31203.377121679547,
+      "median_ae": 22821.729235043516,
+      "r2": -0.039345047193929616,
+      "groups": {
+        "occupation": {
+          "Data Engineer": {
+            "n": 2,
+            "suppressed": true
+          },
+          "Data Scientist": {
+            "n": 25,
+            "mae": 21717.983435452796,
+            "rmse": 25830.14563957352,
+            "median_ae": 22429.67618728205,
+            "r2": -0.00045787646123574
+          }
+        },
+        "seniority": {
+          "Unknown": {
+            "n": 24,
+            "mae": 25524.94124161333,
+            "rmse": 31892.87860806842,
+            "median_ae": 24894.005097498433,
+            "r2": -0.04577152158922093
+          },
+          "lead": {
+            "n": 1,
+            "suppressed": true
+          },
+          "mid level": {
+            "n": 2,
+            "suppressed": true
+          }
+        },
+        "region": {
+          "Northeast": {
+            "n": 2,
+            "suppressed": true
+          },
+          "South": {
+            "n": 21,
+            "mae": 23128.23094234685,
+            "rmse": 27030.781745771354,
+            "median_ae": 22821.729235043516,
+            "r2": -0.026790148175262818
+          },
+          "West": {
+            "n": 4,
+            "suppressed": true
+          }
+        }
+      },
+      "mae_savings": {
+        "global": 17.717374799452955,
+        "local": 159.17107850315733
+      }
+    },
+    "forest": {
+      "n": 27,
+      "mae": 25033.351454769057,
+      "rmse": 30764.320354167634,
+      "median_ae": 21615.45747300057,
+      "r2": -0.0103019728881657,
+      "groups": {
+        "occupation": {
+          "Data Engineer": {
+            "n": 2,
+            "suppressed": true
+          },
+          "Data Scientist": {
+            "n": 25,
+            "mae": 21733.93312621762,
+            "rmse": 25898.983976845273,
+            "median_ae": 17553.86777520577,
+            "r2": -0.00579750002390278
+          }
+        },
+        "seniority": {
+          "Unknown": {
+            "n": 24,
+            "mae": 24933.975708975817,
+            "rmse": 31173.46195307111,
+            "median_ae": 19584.66262410317,
+            "r2": 0.0008758836120977831
+          },
+          "lead": {
+            "n": 1,
+            "suppressed": true
+          },
+          "mid level": {
+            "n": 2,
+            "suppressed": true
+          }
+        },
+        "region": {
+          "Northeast": {
+            "n": 2,
+            "suppressed": true
+          },
+          "South": {
+            "n": 21,
+            "mae": 23970.18683493854,
+            "rmse": 27872.610351773692,
+            "median_ae": 22323.898290444602,
+            "r2": -0.09174137189370146
+          },
+          "West": {
+            "n": 4,
+            "suppressed": true
+          }
+        }
+      },
+      "mae_savings": {
+        "global": 227.92632300871992,
+        "local": 369.3800267124243
+      }
+    },
+    "xgb": {
+      "n": 27,
+      "mae": 24178.814453125,
+      "rmse": 28921.939453125,
+      "median_ae": 21754.71875,
+      "r2": 0.10708248615264893,
+      "groups": {
+        "occupation": {
+          "Data Engineer": {
+            "n": 2,
+            "suppressed": true
+          },
+          "Data Scientist": {
+            "n": 25,
+            "mae": 22107.5859375,
+            "rmse": 26511.1796875,
+            "median_ae": 17626.140625,
+            "r2": -0.0539093017578125
+          }
+        },
+        "seniority": {
+          "Unknown": {
+            "n": 24,
+            "mae": 24527.533203125,
+            "rmse": 29290.51953125,
+            "median_ae": 22091.26953125,
+            "r2": 0.11792910099029541
+          },
+          "lead": {
+            "n": 1,
+            "suppressed": true
+          },
+          "mid level": {
+            "n": 2,
+            "suppressed": true
+          }
+        },
+        "region": {
+          "Northeast": {
+            "n": 2,
+            "suppressed": true
+          },
+          "South": {
+            "n": 21,
+            "mae": 24596.1796875,
+            "rmse": 28526.927734375,
+            "median_ae": 22427.8203125,
+            "r2": -0.14360105991363525
+          },
+          "West": {
+            "n": 4,
+            "suppressed": true
+          }
+        }
+      },
+      "mae_savings": {
+        "global": 1082.4633246527774,
+        "local": 1223.9170283564818
+      }
+    }
+  },
+  "interval": {
+    "hits": 23,
+    "n": 27,
+    "coverage": 0.8518518518518519,
+    "width": 87692.84375,
+    "validated": false
+  },
+  "target": "proxy",
+  "version": "0f56045ffc2234497fbbe3cdf848a34939cb60290eee8da21e10785a910bdbc7",
+  "meta": {
+    "batches": [
+      {
+        "source": "usajobs",
+        "snapshot": "2024-01-01",
+        "collected": "2026-12-29 18:23:24.847508",
+        "parameters_hash": "b0a6528b469f3bb6ad07af7063519eb89500d06e1a3a7d694d63bbfc008a273c"
+      },
+      {
+        "source": "usajobs",
+        "snapshot": "2024-04-01",
+        "collected": "2026-12-29 18:23:32.796450",
+        "parameters_hash": "45113af8e726bee9e784cb15a90a8ce402cf10c3493f07e2cb1a70b622865144"
+      },
+      {
+        "source": "usajobs",
+        "snapshot": "2024-07-01",
+        "collected": "2026-12-29 18:23:40.449896",
+        "parameters_hash": "be43f6a4ff75494bc3b1502737fa36fb6a5ffe1d4631976916475da9c7202c09"
+      },
+      {
+        "source": "usajobs",
+        "snapshot": "2024-10-01",
+        "collected": "2026-12-29 18:23:53.600968",
+        "parameters_hash": "46b87a645e04244f45489d0f415f6abc20c832fc71bb8be29d437db781a7acc5"
+      },
+      {
+        "source": "usajobs",
+        "snapshot": "2025-01-01",
+        "collected": "2026-12-29 18:24:03.160356",
+        "parameters_hash": "f2e493f35ca02dd1eb48dac63ad15c7eb3a9e54c70043bc08436a704cedc32a8"
+      },
+      {
+        "source": "usajobs",
+        "snapshot": "2025-04-01",
+        "collected": "2026-12-29 18:24:11.334761",
+        "parameters_hash": "270c06271fe0e7bf101fc9ec82926336b853c53c7c227cafddaedebeef9fb547"
+      },
+      {
+        "source": "usajobs",
+        "snapshot": "2025-07-01",
+        "collected": "2026-12-29 18:24:21.485152",
+        "parameters_hash": "4e0b4609c24e6c5b0f1f6cd0f8294ca57fce4393f927a9df516679bb58ba5e15"
+      },
+      {
+        "source": "usajobs",
+        "snapshot": "2025-10-01",
+        "collected": "2026-12-29 18:24:30.807277",
+        "parameters_hash": "7bc57116b6e71a003fc0f16e579e399ffc5522dcc0531b4c676ce00d13a7747a"
+      }
+    ],
+    "extractor": "v1.2/spacy-3.8.21",
+    "dataset": "federal-1560-2024-25",
+    "mode": "research",
+    "is_synthetic": false,
+    "before_overlap_check": 409,
+    "retained": 376,
+    "snapshot": "6798528bcfd50cf59135532226a3d7c6816bb9ba10aaca4b27601fc6759f2f90"
+  },
+  "scores": {
+    "global": {
+      "cv_mae": [
+        24119.970588235294,
+        26192.196428571428
+      ],
+      "validation": {
+        "n": 39,
+        "mae": 25458.17948717949,
+        "rmse": 30354.00736670446,
+        "median_ae": 24647.5,
+        "r2": -0.0371885095887603
+      }
+    },
+    "local": {
+      "cv_mae": [
+        27363.235294117647,
+        28368.10714285714
+      ],
+      "validation": {
+        "n": 39,
+        "mae": 25088.98076923077,
+        "rmse": 31096.49172527654,
+        "median_ae": 24917.5,
+        "r2": -0.08855008661852715
+      }
+    },
+    "linear": {
+      "cv_mae": [
+        27160.396656906916,
+        29747.509799837542
+      ],
+      "validation": {
+        "n": 39,
+        "mae": 28104.999114404938,
+        "rmse": 34246.70245831671,
+        "median_ae": 22064.71414019029,
+        "r2": -0.32027119311825847
+      }
+    },
+    "ridge": {
+      "cv_mae": [
+        22944.41691754865,
+        28347.633009826142
+      ],
+      "validation": {
+        "n": 39,
+        "mae": 24683.96925243736,
+        "rmse": 30208.698659969556,
+        "median_ae": 25166.049782490678,
+        "r2": -0.027281957309148508
+      }
+    },
+    "elastic": {
+      "cv_mae": [
+        24103.45071051387,
+        26323.325709027256
+      ],
+      "validation": {
+        "n": 39,
+        "mae": 26156.962379380653,
+        "rmse": 30782.312462674614,
+        "median_ae": 26776.305170322623,
+        "r2": -0.0666651620110128
+      }
+    },
+    "forest": {
+      "cv_mae": [
+        26063.93334799221,
+        25310.154183175946
+      ],
+      "validation": {
+        "n": 39,
+        "mae": 24405.291932050193,
+        "rmse": 29437.376790075865,
+        "median_ae": 20906.218414853647,
+        "r2": 0.024507712891740918
+      }
+    },
+    "xgb": {
+      "cv_mae": [
+        28358.408203125,
+        26433.416015625
+      ],
+      "validation": {
+        "n": 39,
+        "mae": 24399.921875,
+        "rmse": 29828.509765625,
+        "median_ae": 26690.171875,
+        "r2": -0.0015871524810791016
+      }
+    }
+  },
+  "counts": [
+    138,
+    39,
+    45,
+    27
+  ],
+  "selected": "xgb",
+  "supported_test_rows": 9,
+  "importance": {
+    "occupation_infrequent_sklearn": 0.0,
+    "state_DC": 334.8960266113281,
+    "state_IL": 879.1900024414062,
+    "state_MD": 250.81471252441406,
+    "state_PA": 0.0,
+    "state_VA": 1931.13037109375,
+    "state_infrequent_sklearn": 4094.352783203125,
+    "region_Northeast": 770.6621704101562,
+    "region_South": 879.4442749023438,
+    "region_West": 326.62847900390625,
+    "seniority_infrequent_sklearn": 0.0,
+    "quarter_2": 378.8381652832031,
+    "quarter_3": 2422.23974609375,
+    "degree": 5425.6025390625,
+    "Python": 998.9390869140625,
+    "SQL": 1013.845458984375,
+    "R": 0.0,
+    "Machine learning": 2179.176025390625,
+    "Data visualization": 1162.890625,
+    "Tableau": 436.932373046875,
+    "SAS": 324.10797119140625,
+    "Natural language processing": 918.6239013671875,
+    "AWS": 130.02479553222656,
+    "Spark": 1405.4163818359375,
+    "Statistics": 0.0,
+    "Regression": 200.19464111328125
+  },
+  "beats_baselines": true
+}

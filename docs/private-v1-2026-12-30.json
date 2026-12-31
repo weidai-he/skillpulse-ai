@@ -1,0 +1,155 @@
+{
+  "fetched": 1177,
+  "verified": 722,
+  "relevant": 535,
+  "unique": 460,
+  "decisions": {
+    "accepted": 460,
+    "ambiguous": 224,
+    "duplicate_exact": 70,
+    "review_title": 198,
+    "excluded_title": 97,
+    "multi_location": 115,
+    "duplicate_near": 5,
+    "invalid": 8
+  },
+  "duplicate": {
+    "n": 75,
+    "denominator": 1177,
+    "percent": 6.37
+  },
+  "quarantine": {
+    "n": 447,
+    "denominator": 1177,
+    "percent": 37.98
+  },
+  "salary": {
+    "disclosure": {
+      "n": 204,
+      "denominator": 460,
+      "percent": 44.35
+    },
+    "verified_base": {
+      "n": 21,
+      "denominator": 460,
+      "percent": 4.57
+    },
+    "annual_range": {
+      "n": 111,
+      "denominator": 460,
+      "percent": 24.13
+    },
+    "tiers": 216,
+    "multitier": 7,
+    "unknown_period": 103
+  },
+  "employers": 105,
+  "largest_employer": {
+    "n": 21,
+    "denominator": 460,
+    "percent": 4.57
+  },
+  "industries": {
+    "Cybersecurity": 23,
+    "Enterprise software": 25,
+    "FinTech": 29,
+    "E-commerce": 18,
+    "Manufacturing": 51,
+    "Generative AI": 20,
+    "Defense technology": 43,
+    "Transportation": 68,
+    "Healthcare": 56,
+    "Consulting": 31,
+    "Data infrastructure": 7,
+    "Crowdfunding": 1,
+    "Media and advertising": 12,
+    "Financial services": 8,
+    "Technology": 66,
+    "Retail": 2
+  },
+  "largest_industry": {
+    "n": 68,
+    "denominator": 460,
+    "percent": 14.78
+  },
+  "states": {
+    "HI": 3,
+    "MD": 22,
+    "GA": 5,
+    "Unknown": 74,
+    "CA": 181,
+    "VA": 27,
+    "NY": 39,
+    "PA": 4,
+    "CO": 4,
+    "AL": 3,
+    "MA": 18,
+    "DC": 11,
+    "MO": 6,
+    "OH": 5,
+    "TX": 17,
+    "WA": 16,
+    "FL": 4,
+    "NC": 7,
+    "MN": 3,
+    "SC": 1,
+    "UT": 2,
+    "KY": 1,
+    "NJ": 3,
+    "NE": 2,
+    "IL": 1,
+    "NV": 1
+  },
+  "roles": {
+    "Data Scientist": 117,
+    "AI Engineer": 47,
+    "Machine Learning Engineer": 134,
+    "Data Analyst": 32,
+    "Data Engineer": 77,
+    "Research Scientist": 43,
+    "Applied Scientist": 9,
+    "Business Intelligence Analyst": 1
+  },
+  "dates": [
+    "2022-05-04",
+    "2026-12-29"
+  ],
+  "source_missing": {
+    "stapply:greenhouse": {
+      "pay": {
+        "n": 230,
+        "denominator": 385,
+        "percent": 59.74
+      },
+      "state": {
+        "n": 69,
+        "denominator": 385,
+        "percent": 17.92
+      },
+      "experience": {
+        "n": 385,
+        "denominator": 385,
+        "percent": 100.0
+      }
+    },
+    "stapply:lever": {
+      "pay": {
+        "n": 26,
+        "denominator": 75,
+        "percent": 34.67
+      },
+      "state": {
+        "n": 5,
+        "denominator": 75,
+        "percent": 6.67
+      },
+      "experience": {
+        "n": 75,
+        "denominator": 75,
+        "percent": 100.0
+      }
+    }
+  },
+  "dataset": "private-v1-2026-12-30",
+  "hash": "78bd79defa8b4765a38bd426fa7fb48f1f0f75dcdd93415f505f3acbfdb1f5d1"
+}

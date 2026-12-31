@@ -1,0 +1,49 @@
+name: skillpulse-ai
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: skillpulse
+      POSTGRES_USER: skillpulse
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U skillpulse -d skillpulse"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  backend:
+    build: .
+    environment:
+      SKILLPULSE_DATABASE_URL: postgresql+psycopg://skillpulse:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/skillpulse
+      SKILLPULSE_ENV: ${SKILLPULSE_ENV:-development}
+      SKILLPULSE_LOG_LEVEL: ${SKILLPULSE_LOG_LEVEL:-INFO}
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    command:
+      - sh
+      - -ec
+      - |
+        uv run --no-sync alembic upgrade head
+        uv run --no-sync python -m skillpulse.db.seed
+        exec uv run --no-sync uvicorn skillpulse.api.main:app --host 0.0.0.0 --port 8000 --no-access-log
+    healthcheck:
+      test: ["CMD", "uv", "run", "--no-sync", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/api/v1/ready', timeout=5)"]
+      interval: 5s
+      timeout: 8s
+      retries: 20
+  frontend:
+    build: ./frontend
+    environment:
+      API_ORIGIN: http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:3000:3000"
+volumes:
+  pgdata:

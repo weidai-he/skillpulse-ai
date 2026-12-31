@@ -1,0 +1,378 @@
+[
+  {
+    "id": "fixture-1",
+    "synthetic": true,
+    "source": "csv",
+    "state": "CA",
+    "role": "Data Scientist",
+    "title": "Junior Data Scientist",
+    "description": "Required: Python and sklearn. Preferred: R programming. Minimum 3 years of experience.",
+    "expected": [
+      {
+        "value": "Python",
+        "priority": "required"
+      },
+      {
+        "value": "Scikit-learn",
+        "priority": "required"
+      },
+      {
+        "value": "R",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-2",
+    "synthetic": true,
+    "source": "csv",
+    "state": "WA",
+    "role": "Data Analyst",
+    "title": "Senior Data Analyst",
+    "description": "Must have SQL and Excel. Tableau preferred. Bachelor's degree.",
+    "expected": [
+      {
+        "value": "SQL",
+        "priority": "required"
+      },
+      {
+        "value": "Excel",
+        "priority": "required"
+      },
+      {
+        "value": "Tableau",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-3",
+    "synthetic": true,
+    "source": "csv",
+    "state": "TX",
+    "role": "Machine Learning Engineer",
+    "title": "Principal Machine Learning Engineer",
+    "description": "Required: PyTorch and Docker. Nice to have Kubernetes. Deploy models.",
+    "expected": [
+      {
+        "value": "PyTorch",
+        "priority": "required"
+      },
+      {
+        "value": "Docker",
+        "priority": "required"
+      },
+      {
+        "value": "Kubernetes",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-4",
+    "synthetic": true,
+    "source": "csv",
+    "state": "NY",
+    "role": "AI Engineer",
+    "title": "Mid-level AI Engineer",
+    "description": "Must have LLMs and RAG. Preferred: prompt engineering and LangChain.",
+    "expected": [
+      {
+        "value": "Large Language Models",
+        "priority": "required"
+      },
+      {
+        "value": "Retrieval-augmented generation",
+        "priority": "required"
+      },
+      {
+        "value": "Prompt engineering",
+        "priority": "preferred"
+      },
+      {
+        "value": "LangChain",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-5",
+    "synthetic": true,
+    "source": "csv",
+    "state": "DC",
+    "role": "Applied Scientist",
+    "title": "Junior Applied Scientist",
+    "description": "Required: Bayesian statistics and A/B testing. Python is a plus.",
+    "expected": [
+      {
+        "value": "Bayesian inference",
+        "priority": "required"
+      },
+      {
+        "value": "A/B testing",
+        "priority": "required"
+      },
+      {
+        "value": "Python",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-6",
+    "synthetic": true,
+    "source": "csv",
+    "state": "MA",
+    "role": "Data Engineer",
+    "title": "Senior Data Engineer",
+    "description": "Required: Postgres, Apache Spark and ETL. Preferred: AWS.",
+    "expected": [
+      {
+        "value": "PostgreSQL",
+        "priority": "required"
+      },
+      {
+        "value": "Spark",
+        "priority": "required"
+      },
+      {
+        "value": "ETL",
+        "priority": "required"
+      },
+      {
+        "value": "AWS",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-7",
+    "synthetic": true,
+    "source": "csv",
+    "state": "IL",
+    "role": "Research Scientist",
+    "title": "Principal Research Scientist",
+    "description": "Required: deep learning and neural networks. PhD preferred. R&D team.",
+    "expected": [
+      {
+        "value": "Deep learning",
+        "priority": "required"
+      },
+      {
+        "value": "Neural networks",
+        "priority": "required"
+      }
+    ]
+  },
+  {
+    "id": "fixture-8",
+    "synthetic": true,
+    "source": "csv",
+    "state": "CO",
+    "role": "Business Intelligence Analyst",
+    "title": "Mid-level Business Intelligence Analyst",
+    "description": "Required: Microsoft Power BI and SQL Server. Preferred: dbt.",
+    "expected": [
+      {
+        "value": "Power BI",
+        "priority": "required"
+      },
+      {
+        "value": "SQL Server",
+        "priority": "required"
+      },
+      {
+        "value": "dbt",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-9",
+    "synthetic": true,
+    "source": "parquet",
+    "state": "CA",
+    "role": "Data Scientist",
+    "title": "Senior Data Scientist",
+    "description": "Required: regression and statistics. Experience with SAS is a plus. No Java required.",
+    "expected": [
+      {
+        "value": "Regression",
+        "priority": "required"
+      },
+      {
+        "value": "Statistics",
+        "priority": "required"
+      },
+      {
+        "value": "SAS",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-10",
+    "synthetic": true,
+    "source": "parquet",
+    "state": "WA",
+    "role": "Data Analyst",
+    "title": "Principal Data Analyst",
+    "description": "Required: Structured Query Language. Preferred: Looker. Go to the office on Mondays.",
+    "expected": [
+      {
+        "value": "SQL",
+        "priority": "required"
+      },
+      {
+        "value": "Looker",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-11",
+    "synthetic": true,
+    "source": "parquet",
+    "state": "TX",
+    "role": "Machine Learning Engineer",
+    "title": "Mid-level Machine Learning Engineer",
+    "description": "Must have programming experience in Go and C. Preferred: CI/CD and Git.",
+    "expected": [
+      {
+        "value": "Go",
+        "priority": "required"
+      },
+      {
+        "value": "C",
+        "priority": "required"
+      },
+      {
+        "value": "CI/CD",
+        "priority": "preferred"
+      },
+      {
+        "value": "Git",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-12",
+    "synthetic": true,
+    "source": "parquet",
+    "state": "NY",
+    "role": "AI Engineer",
+    "title": "Junior AI Engineer",
+    "description": "Required: large language models and generative AI. AWS is not required. Preferred: pgvector.",
+    "expected": [
+      {
+        "value": "Large Language Models",
+        "priority": "required"
+      },
+      {
+        "value": "Generative AI",
+        "priority": "required"
+      },
+      {
+        "value": "pgvector",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-13",
+    "synthetic": true,
+    "source": "parquet",
+    "state": "DC",
+    "role": "Applied Scientist",
+    "title": "Senior Applied Scientist",
+    "description": "Required: Scikit-learn and TensorFlow. Azure would be a plus.",
+    "expected": [
+      {
+        "value": "Scikit-learn",
+        "priority": "required"
+      },
+      {
+        "value": "TensorFlow",
+        "priority": "required"
+      },
+      {
+        "value": "Azure",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-14",
+    "synthetic": true,
+    "source": "parquet",
+    "state": "MA",
+    "role": "Data Engineer",
+    "title": "Principal Data Engineer",
+    "description": "Must have Amazon Web Services and Airflow. Preferred: Kafka. Build data pipelines.",
+    "expected": [
+      {
+        "value": "AWS",
+        "priority": "required"
+      },
+      {
+        "value": "Airflow",
+        "priority": "required"
+      },
+      {
+        "value": "Kafka",
+        "priority": "preferred"
+      },
+      {
+        "value": "Data pipelines",
+        "priority": "unspecified"
+      }
+    ]
+  },
+  {
+    "id": "fixture-15",
+    "synthetic": true,
+    "source": "parquet",
+    "state": "IL",
+    "role": "Research Scientist",
+    "title": "Mid-level Research Scientist",
+    "description": "Required: C++ and Python. Preferred: distributed computing. Avoid vitamin C claims.",
+    "expected": [
+      {
+        "value": "C++",
+        "priority": "required"
+      },
+      {
+        "value": "Python",
+        "priority": "required"
+      },
+      {
+        "value": "Distributed computing",
+        "priority": "preferred"
+      }
+    ]
+  },
+  {
+    "id": "fixture-16",
+    "synthetic": true,
+    "source": "parquet",
+    "state": "CO",
+    "role": "Business Intelligence Analyst",
+    "title": "Junior Business Intelligence Analyst",
+    "description": "Required: Tableau and PostgreSQL. Preferred: Snowflake. Track sales qualified leads (SQL).",
+    "expected": [
+      {
+        "value": "Tableau",
+        "priority": "required"
+      },
+      {
+        "value": "PostgreSQL",
+        "priority": "required"
+      },
+      {
+        "value": "Snowflake",
+        "priority": "preferred"
+      }
+    ]
+  }
+]

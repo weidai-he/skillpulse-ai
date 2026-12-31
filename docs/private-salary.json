@@ -1,0 +1,57 @@
+{
+  "dataset": "private-v1-2026-12-30",
+  "disclosure": {
+    "n": 204,
+    "denominator": 460,
+    "percent": 44.35
+  },
+  "verified_base": {
+    "n": 21,
+    "denominator": 460,
+    "percent": 4.57
+  },
+  "annual_range": {
+    "n": 111,
+    "denominator": 460,
+    "percent": 24.13
+  },
+  "tiers": 216,
+  "multitier": 7,
+  "unknown_period": 103,
+  "source_missing": {
+    "stapply:greenhouse": {
+      "pay": {
+        "n": 230,
+        "denominator": 385,
+        "percent": 59.74
+      },
+      "state": {
+        "n": 69,
+        "denominator": 385,
+        "percent": 17.92
+      },
+      "experience": {
+        "n": 385,
+        "denominator": 385,
+        "percent": 100.0
+      }
+    },
+    "stapply:lever": {
+      "pay": {
+        "n": 26,
+        "denominator": 75,
+        "percent": 34.67
+      },
+      "state": {
+        "n": 5,
+        "denominator": 75,
+        "percent": 6.67
+      },
+      "experience": {
+        "n": 75,
+        "denominator": 75,
+        "percent": 100.0
+      }
+    }
+  }
+}

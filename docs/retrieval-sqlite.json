@@ -1,0 +1,530 @@
+{
+  "context": {
+    "source": "USAJOBS 1560, verified U.S. historical postings",
+    "snapshot": "6798528bcfd50cf59135532226a3d7c6816bb9ba10aaca4b27601fc6759f2f90",
+    "filters": {},
+    "n": 376,
+    "dates": [
+      "2024-01-02",
+      "2025-12-30"
+    ],
+    "limitations": "Federal sample only. Tags can miss requirements. Salary filters use employer annual USD midpoints of unknown basis. No national totals or current vacancies."
+  },
+  "backend": "sqlite",
+  "judgments": "automated NLP tag proxy",
+  "k": 5,
+  "summary": {
+    "lexical": {
+      "precision": 0.92,
+      "recall": 0.10789410881340523,
+      "rr": 0.8833333333333333,
+      "ndcg": 0.8938113222081432,
+      "median_ms": 4.380500002298504,
+      "mean_ms": 4.841609997674823
+    },
+    "vector": {
+      "precision": 0.68,
+      "recall": 0.06419737871423611,
+      "rr": 0.8666666666666667,
+      "ndcg": 0.7032343888151213,
+      "median_ms": 102.77235001558438,
+      "mean_ms": 196.32486999034882
+    },
+    "hybrid": {
+      "precision": 0.9,
+      "recall": 0.10080501511140831,
+      "rr": 0.95,
+      "ndcg": 0.9082781187222185,
+      "median_ms": 108.72294998262078,
+      "mean_ms": 112.16041998704895
+    }
+  },
+  "details": {
+    "lexical": [
+      {
+        "query": "Python",
+        "keys": [
+          "usajobs/796897500",
+          "usajobs/818502900",
+          "usajobs/805526900",
+          "usajobs/823097500",
+          "usajobs/796895100"
+        ],
+        "relevant": 127,
+        "ms": 6.066799978725612,
+        "precision": 1.0,
+        "recall": 0.03937007874015748,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "SQL",
+        "keys": [
+          "usajobs/818502900",
+          "usajobs/796897500",
+          "usajobs/823097500",
+          "usajobs/796895100",
+          "usajobs/778314700"
+        ],
+        "relevant": 78,
+        "ms": 3.276499919593334,
+        "precision": 1.0,
+        "recall": 0.0641025641025641,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "machine learning",
+        "keys": [
+          "usajobs/771612200",
+          "usajobs/813958100",
+          "usajobs/790171200",
+          "usajobs/778314700",
+          "usajobs/795463200"
+        ],
+        "relevant": 142,
+        "ms": 4.251200007274747,
+        "precision": 1.0,
+        "recall": 0.035211267605633804,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "interactive dashboards",
+        "keys": [
+          "usajobs/777937900",
+          "usajobs/820372600",
+          "usajobs/779057700",
+          "usajobs/790601300",
+          "usajobs/790171200"
+        ],
+        "relevant": 62,
+        "ms": 2.8411000967025757,
+        "precision": 0.6,
+        "recall": 0.04838709677419355,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.4468535299918563
+      },
+      {
+        "query": "natural language processing",
+        "keys": [
+          "usajobs/784854900",
+          "usajobs/813958100",
+          "usajobs/795622300",
+          "usajobs/784082800",
+          "usajobs/789530000"
+        ],
+        "relevant": 40,
+        "ms": 4.825599957257509,
+        "precision": 1.0,
+        "recall": 0.125,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "data visualization",
+        "keys": [
+          "usajobs/784854900",
+          "usajobs/850393800",
+          "usajobs/784082800",
+          "usajobs/802676900",
+          "usajobs/823010600"
+        ],
+        "relevant": 84,
+        "ms": 8.716900018043816,
+        "precision": 0.8,
+        "recall": 0.047619047619047616,
+        "rr": 0.5,
+        "ndcg": 0.6608397947263839
+      },
+      {
+        "query": "cloud infrastructure",
+        "keys": [
+          "usajobs/820372600",
+          "usajobs/819834600",
+          "usajobs/820199300",
+          "usajobs/849091100",
+          "usajobs/841208900"
+        ],
+        "relevant": 16,
+        "ms": 3.7127999821677804,
+        "precision": 0.8,
+        "recall": 0.25,
+        "rr": 1.0,
+        "ndcg": 0.830419897363192
+      },
+      {
+        "query": "statistical analysis",
+        "keys": [
+          "usajobs/817471500",
+          "usajobs/801017400",
+          "usajobs/852159400",
+          "usajobs/780266000",
+          "usajobs/771612200"
+        ],
+        "relevant": 358,
+        "ms": 7.664300035685301,
+        "precision": 1.0,
+        "recall": 0.013966480446927373,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "SAS",
+        "keys": [
+          "usajobs/778314700",
+          "usajobs/788688900",
+          "usajobs/821885500",
+          "usajobs/799050200",
+          "usajobs/787067100"
+        ],
+        "relevant": 41,
+        "ms": 2.5510999839752913,
+        "precision": 1.0,
+        "recall": 0.12195121951219512,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "regression modeling",
+        "keys": [
+          "usajobs/815306500",
+          "usajobs/853342300",
+          "usajobs/784082800",
+          "usajobs/777315000",
+          "usajobs/784801100"
+        ],
+        "relevant": 15,
+        "ms": 4.509799997322261,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "rr": 1.0,
+        "ndcg": 1.0
+      }
+    ],
+    "vector": [
+      {
+        "query": "Python",
+        "keys": [
+          "usajobs/795622300",
+          "usajobs/814917800",
+          "usajobs/818502900",
+          "usajobs/778314700",
+          "usajobs/795463200"
+        ],
+        "relevant": 127,
+        "ms": 990.3856000164524,
+        "precision": 1.0,
+        "recall": 0.03937007874015748,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "SQL",
+        "keys": [
+          "usajobs/814022400",
+          "usajobs/794711800",
+          "usajobs/774519900",
+          "usajobs/796549100",
+          "usajobs/829265300"
+        ],
+        "relevant": 78,
+        "ms": 101.79819993209094,
+        "precision": 0.2,
+        "recall": 0.01282051282051282,
+        "rr": 1.0,
+        "ndcg": 0.3391602052736161
+      },
+      {
+        "query": "machine learning",
+        "keys": [
+          "usajobs/814917800",
+          "usajobs/813958100",
+          "usajobs/823666200",
+          "usajobs/794711800",
+          "usajobs/795622300"
+        ],
+        "relevant": 142,
+        "ms": 97.31189999729395,
+        "precision": 1.0,
+        "recall": 0.035211267605633804,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "interactive dashboards",
+        "keys": [
+          "usajobs/816267800",
+          "usajobs/852159400",
+          "usajobs/781343900",
+          "usajobs/812123800",
+          "usajobs/770794900"
+        ],
+        "relevant": 62,
+        "ms": 102.94380004052073,
+        "precision": 0.6,
+        "recall": 0.04838709677419355,
+        "rr": 1.0,
+        "ndcg": 0.7227265726449519
+      },
+      {
+        "query": "natural language processing",
+        "keys": [
+          "usajobs/795622300",
+          "usajobs/823666200",
+          "usajobs/794711800",
+          "usajobs/812123800",
+          "usajobs/770794900"
+        ],
+        "relevant": 40,
+        "ms": 100.07519996725023,
+        "precision": 1.0,
+        "recall": 0.125,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "data visualization",
+        "keys": [
+          "usajobs/796549100",
+          "usajobs/780188100",
+          "usajobs/811095300",
+          "usajobs/770794900",
+          "usajobs/812123800"
+        ],
+        "relevant": 84,
+        "ms": 114.87049993593246,
+        "precision": 0.6,
+        "recall": 0.03571428571428571,
+        "rr": 1.0,
+        "ndcg": 0.7227265726449519
+      },
+      {
+        "query": "cloud infrastructure",
+        "keys": [
+          "usajobs/784854900",
+          "usajobs/788679300",
+          "usajobs/795622300",
+          "usajobs/849091100",
+          "usajobs/812123800"
+        ],
+        "relevant": 16,
+        "ms": 138.04250000976026,
+        "precision": 0.4,
+        "recall": 0.125,
+        "rr": 1.0,
+        "ndcg": 0.48522855511632257
+      },
+      {
+        "query": "statistical analysis",
+        "keys": [
+          "usajobs/801017400",
+          "usajobs/794711800",
+          "usajobs/811095300",
+          "usajobs/852159400",
+          "usajobs/824347400"
+        ],
+        "relevant": 358,
+        "ms": 117.59070004336536,
+        "precision": 1.0,
+        "recall": 0.013966480446927373,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "SAS",
+        "keys": [
+          "usajobs/825498900",
+          "usajobs/821674800",
+          "usajobs/788688900",
+          "usajobs/821885500",
+          "usajobs/778314700"
+        ],
+        "relevant": 41,
+        "ms": 97.62939997017384,
+        "precision": 0.6,
+        "recall": 0.07317073170731707,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.4468535299918563
+      },
+      {
+        "query": "regression modeling",
+        "keys": [
+          "usajobs/823666200",
+          "usajobs/824347400",
+          "usajobs/811095300",
+          "usajobs/794711800",
+          "usajobs/835949700"
+        ],
+        "relevant": 15,
+        "ms": 102.60089999064803,
+        "precision": 0.4,
+        "recall": 0.13333333333333333,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.3156484524795145
+      }
+    ],
+    "hybrid": [
+      {
+        "query": "Python",
+        "keys": [
+          "usajobs/818502900",
+          "usajobs/796897500",
+          "usajobs/778314700",
+          "usajobs/823097500",
+          "usajobs/813958100"
+        ],
+        "relevant": 127,
+        "ms": 114.15369994938374,
+        "precision": 1.0,
+        "recall": 0.03937007874015748,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "SQL",
+        "keys": [
+          "usajobs/818502900",
+          "usajobs/787365300",
+          "usajobs/821674800",
+          "usajobs/778314700",
+          "usajobs/796897500"
+        ],
+        "relevant": 78,
+        "ms": 107.03379998449236,
+        "precision": 1.0,
+        "recall": 0.0641025641025641,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "machine learning",
+        "keys": [
+          "usajobs/813958100",
+          "usajobs/823666200",
+          "usajobs/788679300",
+          "usajobs/795463200",
+          "usajobs/841208900"
+        ],
+        "relevant": 142,
+        "ms": 103.42239995952696,
+        "precision": 1.0,
+        "recall": 0.035211267605633804,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "interactive dashboards",
+        "keys": [
+          "usajobs/820372600",
+          "usajobs/852159400",
+          "usajobs/812123800",
+          "usajobs/770794900",
+          "usajobs/790601300"
+        ],
+        "relevant": 62,
+        "ms": 102.90339996572584,
+        "precision": 0.4,
+        "recall": 0.03225806451612903,
+        "rr": 0.5,
+        "ndcg": 0.34519134224686937
+      },
+      {
+        "query": "natural language processing",
+        "keys": [
+          "usajobs/795622300",
+          "usajobs/813958100",
+          "usajobs/794711800",
+          "usajobs/784854900",
+          "usajobs/823666200"
+        ],
+        "relevant": 40,
+        "ms": 109.02239999268204,
+        "precision": 1.0,
+        "recall": 0.125,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "data visualization",
+        "keys": [
+          "usajobs/816267800",
+          "usajobs/784082800",
+          "usajobs/852159400",
+          "usajobs/790601300",
+          "usajobs/781343900"
+        ],
+        "relevant": 84,
+        "ms": 143.20749999023974,
+        "precision": 1.0,
+        "recall": 0.05952380952380952,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "cloud infrastructure",
+        "keys": [
+          "usajobs/849091100",
+          "usajobs/820372600",
+          "usajobs/841208900",
+          "usajobs/784854900",
+          "usajobs/820199300"
+        ],
+        "relevant": 16,
+        "ms": 116.1646000109613,
+        "precision": 0.8,
+        "recall": 0.25,
+        "rr": 1.0,
+        "ndcg": 0.8687949224876582
+      },
+      {
+        "query": "statistical analysis",
+        "keys": [
+          "usajobs/801017400",
+          "usajobs/852159400",
+          "usajobs/794711800",
+          "usajobs/817471500",
+          "usajobs/811095300"
+        ],
+        "relevant": 358,
+        "ms": 112.90880001615733,
+        "precision": 1.0,
+        "recall": 0.013966480446927373,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "SAS",
+        "keys": [
+          "usajobs/788688900",
+          "usajobs/778314700",
+          "usajobs/821885500",
+          "usajobs/852955500",
+          "usajobs/798118800"
+        ],
+        "relevant": 41,
+        "ms": 104.36410002876073,
+        "precision": 1.0,
+        "recall": 0.12195121951219512,
+        "rr": 1.0,
+        "ndcg": 1.0
+      },
+      {
+        "query": "regression modeling",
+        "keys": [
+          "usajobs/811095300",
+          "usajobs/815306500",
+          "usajobs/794711800",
+          "usajobs/819555000",
+          "usajobs/792744300"
+        ],
+        "relevant": 15,
+        "ms": 108.42349997255951,
+        "precision": 0.8,
+        "recall": 0.26666666666666666,
+        "rr": 1.0,
+        "ndcg": 0.8687949224876582
+      }
+    ]
+  }
+}

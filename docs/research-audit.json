@@ -1,0 +1,373 @@
+{
+  "cohorts": [
+    {
+      "version": "federal-1560-2024-25",
+      "hash": "6798528bcfd50cf59135532226a3d7c6816bb9ba10aaca4b27601fc6759f2f90",
+      "n": 376,
+      "first": "2024-01-02",
+      "last": "2025-12-30",
+      "employers": 126,
+      "jurisdictions": 33,
+      "coverage": {
+        "Largest employer label": 17,
+        "Top five employer labels": 68,
+        "Reported USD bounds": 374,
+        "Single usable annualized range": 374,
+        "No usable midpoint": 2,
+        "Missing state": 0,
+        "Missing metro": 376,
+        "Missing experience years": 376,
+        "Missing arrangement": 376,
+        "Missing text": 0,
+        "No completed extraction": 0
+      },
+      "sector": {
+        "Federal": 376
+      },
+      "source": {
+        "usajobs": 376
+      },
+      "role": {
+        "Data Scientist": 373,
+        "Data Engineer": 2,
+        "Data Analyst": 1
+      },
+      "state": {
+        "DC": 131,
+        "MD": 66,
+        "VA": 46,
+        "IL": 28,
+        "PA": 10,
+        "CA": 10,
+        "CO": 10,
+        "HI": 8,
+        "AZ": 7,
+        "AL": 6,
+        "NC": 5,
+        "FL": 5,
+        "GA": 5,
+        "CT": 4,
+        "TX": 4,
+        "MS": 4,
+        "WA": 3,
+        "TN": 3,
+        "NJ": 2,
+        "OH": 2,
+        "OR": 2,
+        "NE": 2,
+        "MA": 2,
+        "KY": 2,
+        "RI": 1,
+        "NY": 1,
+        "IA": 1,
+        "UT": 1,
+        "SC": 1,
+        "ID": 1,
+        "MI": 1,
+        "OK": 1,
+        "ME": 1
+      },
+      "industry": {
+        "Federal government": 376
+      },
+      "arrangement": {
+        "Unknown": 376
+      },
+      "provenance": {
+        "Employer": 374,
+        "Missing": 2
+      },
+      "seniority": {
+        "Unknown": 368,
+        "senior": 3,
+        "lead": 2,
+        "mid level": 2,
+        "principal": 1
+      },
+      "collected": {
+        "2026-12-29": 376
+      }
+    },
+    {
+      "version": "private-v1-2026-12-30",
+      "hash": "4a661784fc72970fd8b83deb9378656cc36153bff41cd759847ac6850ffd6faa",
+      "n": 460,
+      "first": "2022-05-04",
+      "last": "2026-12-29",
+      "employers": 105,
+      "jurisdictions": 25,
+      "coverage": {
+        "Largest employer label": 21,
+        "Top five employer labels": 89,
+        "Reported USD bounds": 204,
+        "Single usable annualized range": 109,
+        "No usable midpoint": 351,
+        "Missing state": 74,
+        "Missing metro": 460,
+        "Missing experience years": 460,
+        "Missing arrangement": 316,
+        "Missing text": 460,
+        "No completed extraction": 460
+      },
+      "sector": {
+        "Private": 460
+      },
+      "source": {
+        "stapply:greenhouse": 385,
+        "stapply:lever": 75
+      },
+      "role": {
+        "Machine Learning Engineer": 134,
+        "Data Scientist": 117,
+        "Data Engineer": 77,
+        "AI Engineer": 47,
+        "Research Scientist": 43,
+        "Data Analyst": 32,
+        "Applied Scientist": 9,
+        "Business Intelligence Analyst": 1
+      },
+      "state": {
+        "CA": 181,
+        "Unknown": 74,
+        "NY": 39,
+        "VA": 27,
+        "MD": 22,
+        "MA": 18,
+        "TX": 17,
+        "WA": 16,
+        "DC": 11,
+        "NC": 7,
+        "MO": 6,
+        "GA": 5,
+        "OH": 5,
+        "PA": 4,
+        "CO": 4,
+        "FL": 4,
+        "HI": 3,
+        "AL": 3,
+        "MN": 3,
+        "NJ": 3,
+        "UT": 2,
+        "NE": 2,
+        "SC": 1,
+        "KY": 1,
+        "IL": 1,
+        "NV": 1
+      },
+      "industry": {
+        "Transportation": 68,
+        "Technology": 66,
+        "Healthcare": 56,
+        "Manufacturing": 51,
+        "Defense technology": 43,
+        "Consulting": 31,
+        "FinTech": 29,
+        "Enterprise software": 25,
+        "Cybersecurity": 23,
+        "Generative AI": 20,
+        "E-commerce": 18,
+        "Media and advertising": 12,
+        "Financial services": 8,
+        "Data infrastructure": 7,
+        "Retail": 2,
+        "Crowdfunding": 1
+      },
+      "arrangement": {
+        "Unknown": 316,
+        "remote": 75,
+        "hybrid": 37,
+        "onsite": 32
+      },
+      "provenance": {
+        "Missing": 256,
+        "Reported range": 139,
+        "Explicit base": 65
+      },
+      "seniority": {
+        "Unknown": 192,
+        "senior": 164,
+        "staff": 56,
+        "intern": 19,
+        "principal": 15,
+        "lead": 8,
+        "junior": 6
+      },
+      "collected": {
+        "2026-12-30": 460
+      }
+    },
+    {
+      "version": "combined-v1-2026-12-30",
+      "hash": "9aa653edd072ad34ef73ff7389c84b7934d37e0a45de065f3f24f29a57291d20",
+      "n": 836,
+      "first": "2022-05-04",
+      "last": "2026-12-29",
+      "employers": 231,
+      "jurisdictions": 36,
+      "coverage": {
+        "Largest employer label": 21,
+        "Top five employer labels": 91,
+        "Reported USD bounds": 578,
+        "Single usable annualized range": 483,
+        "No usable midpoint": 353,
+        "Missing state": 74,
+        "Missing metro": 836,
+        "Missing experience years": 836,
+        "Missing arrangement": 692,
+        "Missing text": 460,
+        "No completed extraction": 460
+      },
+      "sector": {
+        "Private": 460,
+        "Federal": 376
+      },
+      "source": {
+        "stapply:greenhouse": 385,
+        "usajobs": 376,
+        "stapply:lever": 75
+      },
+      "role": {
+        "Data Scientist": 490,
+        "Machine Learning Engineer": 134,
+        "Data Engineer": 79,
+        "AI Engineer": 47,
+        "Research Scientist": 43,
+        "Data Analyst": 33,
+        "Applied Scientist": 9,
+        "Business Intelligence Analyst": 1
+      },
+      "state": {
+        "CA": 191,
+        "DC": 142,
+        "MD": 88,
+        "Unknown": 74,
+        "VA": 73,
+        "NY": 40,
+        "IL": 29,
+        "TX": 21,
+        "MA": 20,
+        "WA": 19,
+        "PA": 14,
+        "CO": 14,
+        "NC": 12,
+        "HI": 11,
+        "GA": 10,
+        "AL": 9,
+        "FL": 9,
+        "AZ": 7,
+        "OH": 7,
+        "MO": 6,
+        "NJ": 5,
+        "CT": 4,
+        "NE": 4,
+        "MS": 4,
+        "UT": 3,
+        "TN": 3,
+        "KY": 3,
+        "MN": 3,
+        "OR": 2,
+        "SC": 2,
+        "RI": 1,
+        "IA": 1,
+        "ID": 1,
+        "MI": 1,
+        "OK": 1,
+        "ME": 1,
+        "NV": 1
+      },
+      "industry": {
+        "Federal government": 376,
+        "Transportation": 68,
+        "Technology": 66,
+        "Healthcare": 56,
+        "Manufacturing": 51,
+        "Defense technology": 43,
+        "Consulting": 31,
+        "FinTech": 29,
+        "Enterprise software": 25,
+        "Cybersecurity": 23,
+        "Generative AI": 20,
+        "E-commerce": 18,
+        "Media and advertising": 12,
+        "Financial services": 8,
+        "Data infrastructure": 7,
+        "Retail": 2,
+        "Crowdfunding": 1
+      },
+      "arrangement": {
+        "Unknown": 692,
+        "remote": 75,
+        "hybrid": 37,
+        "onsite": 32
+      },
+      "provenance": {
+        "Employer": 374,
+        "Missing": 258,
+        "Reported range": 139,
+        "Explicit base": 65
+      },
+      "seniority": {
+        "Unknown": 560,
+        "senior": 167,
+        "staff": 56,
+        "intern": 19,
+        "principal": 16,
+        "lead": 10,
+        "junior": 6,
+        "mid level": 2
+      },
+      "collected": {
+        "2026-12-30": 460,
+        "2026-12-29": 376
+      }
+    }
+  ],
+  "growth": 122.3,
+  "base_employers": 4,
+  "salary": {
+    "disclosure": {
+      "n": 204,
+      "denominator": 460,
+      "percent": 44.35
+    },
+    "verified_base": {
+      "n": 21,
+      "denominator": 460,
+      "percent": 4.57
+    },
+    "annual_range": {
+      "n": 111,
+      "denominator": 460,
+      "percent": 24.13
+    },
+    "tiers": 216,
+    "multitier": 7,
+    "unknown_period": 103
+  },
+  "ranges": {
+    "Federal annual, basis unknown": {
+      "n": 374,
+      "median_low": 117962.0,
+      "median_high": 153354.0
+    },
+    "Private explicit annual base": {
+      "n": 21,
+      "median_low": 200000.0,
+      "median_high": 230000.0
+    }
+  },
+  "federal": {
+    "regression_n": 371,
+    "tests": 8,
+    "discoveries": 0,
+    "models": 7,
+    "test_n": 27,
+    "xgb_mae": 24179,
+    "median_mae": 25261,
+    "queries": 10,
+    "ndcg5": 0.839,
+    "passed": 15,
+    "probes": 15,
+    "probe_cost": 0
+  }
+}
